@@ -1,0 +1,40 @@
+{
+  "roles": {
+    "registerStaff": "",
+    "registered": "",
+    "unregistered": "",
+    "male": "",
+    "female": "",
+    "vip": "",
+    "random": ""
+  },
+  "logs": {
+    "default": "",
+    "moderation": "",
+    "registration": "",
+    "guard": "",
+    "messages": "",
+    "members": "",
+    "voice": "",
+    "roles": "",
+    "channels": ""
+  },
+  "roleMenus": [
+    { "key": "games", "title": "Oyun rolleri", "multiple": true, "roles": [] },
+    { "key": "zodiac", "title": "Burç rolleri", "multiple": false, "roles": [] },
+    { "key": "colors", "title": "Renk rolleri", "multiple": false, "roles": [] },
+    { "key": "relation", "title": "İlişki rolleri", "multiple": false, "roles": [] }
+  ],
+  "tickets": { "categoryId": "", "supportRoleId": "" },
+  "guard": {
+    "enabled": false,
+    "blockInvites": true,
+    "spamThreshold": 6,
+    "spamWindowSeconds": 7,
+    "timeoutSeconds": 600,
+    "exemptRoleIds": [],
+    "exemptUserIds": [],
+    "auditThreshold": 3,
+    "auditWindowSeconds": 20
+  }
+}
